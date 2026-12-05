@@ -1,0 +1,35 @@
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,Arial,sans-serif;background:#f4f7f0;color:#222}
+header{display:flex;gap:14px;align-items:center;padding:12px 20px;background:#fff;border-bottom:1px solid #e3e8dc;flex-wrap:wrap}
+.logo{font-weight:800;font-size:24px;color:#e5322d}.logo span{color:#222}
+.search{flex:1;min-width:180px;display:flex}.search input{flex:1;padding:10px;border:1px solid #84c225;border-radius:6px 0 0 6px}
+.search button{background:#84c225;border:0;color:#fff;padding:0 16px;border-radius:0 6px 6px 0}
+.basket{background:#f1f1f1;border:0;padding:10px 14px;border-radius:8px;font-weight:600;cursor:pointer}
+.drawer{position:absolute;right:20px;top:64px;width:300px;background:#fff;border:1px solid #ddd;border-radius:10px;padding:14px;z-index:9;box-shadow:0 10px 24px rgba(0,0,0,.2)}
+.line{display:flex;justify-content:space-between;font-size:13px;margin:6px 0}
+.hero{perspective:900px;display:flex;align-items:center;justify-content:space-around;gap:20px;padding:28px 20px;background:linear-gradient(120deg,#2d5a0e,#84c225);color:#fff;flex-wrap:wrap}
+.hero h1{margin:0 0 8px}.scene{width:200px;height:200px;transform-style:preserve-3d;animation:spin 14s linear infinite;position:relative}
+.scene div{position:absolute;inset:0;display:grid;place-items:center;font-size:64px;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.4);border-radius:18px}
+.scene div:nth-child(1){transform:translateZ(110px)}.scene div:nth-child(2){transform:rotateY(90deg) translateZ(110px)}
+.scene div:nth-child(3){transform:rotateY(180deg) translateZ(110px)}.scene div:nth-child(4){transform:rotateY(270deg) translateZ(110px)}
+@keyframes spin{to{transform:rotateX(-12deg) rotateY(360deg)}}
+.hub{display:flex;gap:12px;padding:16px 20px;overflow-x:auto}
+.hub button{flex:0 0 auto;padding:10px 16px;border:1px solid #ddd;background:#fff;border-radius:999px;cursor:pointer;transition:.2s}
+.hub button:hover{transform:translateY(-4px) scale(1.05)}.hub .on{background:#84c225;color:#fff;border-color:#84c225}
+main{display:grid;grid-template-columns:200px 1fr;gap:20px;padding:0 20px 100px}
+aside{background:#fff;border:1px solid #e3e8dc;border-radius:10px;padding:14px;font-size:14px;align-self:start}
+aside h4{margin:10px 0 6px;border-bottom:1px solid #e3e8dc;padding-bottom:4px}aside label{display:block;color:#555;margin:5px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:16px}
+.card{background:#fff;border:1px solid #e3e8dc;border-radius:12px;padding:12px;transition:.3s}
+.card:hover{transform:perspective(600px) rotateX(5deg) rotateY(-6deg) translateY(-6px);box-shadow:0 14px 24px rgba(0,0,0,.18)}
+.off{color:#e5322d;font-size:12px;text-align:right}.em{font-size:60px;text-align:center;margin:6px 0}
+.card small{color:#777;display:block}.card b{display:block;font-size:14px;margin:2px 0 8px;min-height:36px}
+.mrp{font-size:13px;margin-bottom:8px}.row{display:flex;gap:8px}.row input{width:48px;padding:4px}
+.add{flex:1;background:#ffd45c;border:0;border-radius:4px;font-weight:700;cursor:pointer}
+.chatbtn{position:fixed;right:20px;bottom:20px;width:58px;height:58px;border-radius:50%;border:0;background:#84c225;font-size:26px;cursor:pointer;animation:pulse 2s infinite;z-index:10}
+@keyframes pulse{to{box-shadow:0 0 0 18px rgba(132,194,37,0)}}
+.chat{position:fixed;right:20px;bottom:90px;width:310px;max-width:calc(100% - 40px);background:#fff;border-radius:14px;box-shadow:0 12px 30px rgba(0,0,0,.25);overflow:hidden;z-index:10}
+.chead{background:#84c225;color:#fff;padding:10px 14px;font-weight:700;display:flex;justify-content:space-between}.chead span{cursor:pointer}
+.msgs{height:220px;overflow-y:auto;padding:10px;font-size:14px}.m{margin:6px 0;padding:7px 10px;border-radius:10px;max-width:88%}
+.bot{background:#f1f4ec}.me{background:#84c225;color:#fff;margin-left:auto}
+.chat form{display:flex}.chat form input{flex:1;border:0;border-top:1px solid #eee;padding:10px}.chat form button{border:0;background:#5a8f10;color:#fff;padding:0 14px}
+@media(max-width:700px){main{grid-template-columns:1fr}}
