@@ -1,0 +1,9 @@
+<!DOCTYPE html><html><body><h3>DOM + Storage demo (open in browser)</h3>
+<form id="f"><input id="t" required minlength="2" placeholder="add item"><button>Add</button></form><ul id="l"></ul>
+<script>
+const l=document.getElementById('l'),k='items';let items=JSON.parse(localStorage.getItem(k)||'[]');
+const draw=()=>{l.innerHTML='';items.forEach((x,i)=>{const li=document.createElement('li');li.dataset.i=i;li.textContent=x+' ';const b=document.createElement('button');b.textContent='x';li.append(b);l.append(li)})};
+l.addEventListener('click',e=>{if(e.target.tagName==='BUTTON'){const li=e.target.closest('li');items.splice(+li.dataset.i,1);localStorage.setItem(k,JSON.stringify(items));draw()}}); // event delegation + traversal
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();items.push(t.value.trim());sessionStorage.setItem('last',t.value);localStorage.setItem(k,JSON.stringify(items));e.target.reset();draw()});
+draw();
+</script></body></html>

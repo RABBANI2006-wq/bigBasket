@@ -1,0 +1,27 @@
+// Knowledge base = RAG corpus (GenAI concepts + store policies). Edit freely.
+const C=(title,text)=>({title,text});
+module.exports=[
+C('Generative AI','Generative Artificial Intelligence creates new content such as text, images, code and audio by learning patterns from large datasets.'),
+C('Large Language Models','LLMs are transformer neural networks trained on huge text corpora to predict the next token, enabling chat, summarisation and code generation.'),
+C('Prompt Engineering','Prompt engineering is designing clear instructions, roles, examples and constraints so a model returns accurate, well formatted answers.'),
+C('NLP','Natural Language Processing lets machines understand and generate human language: tokenization, parsing, sentiment, translation and question answering.'),
+C('Machine Learning','Machine learning trains algorithms on data to learn patterns and make predictions without explicit rules: supervised, unsupervised and reinforcement learning.'),
+C('Deep Learning','Deep learning uses neural networks with many layers to learn hierarchical features from images, speech and text.'),
+C('Neural Networks','A neural network is layers of weighted neurons with activation functions, trained by backpropagation and gradient descent to minimise loss.'),
+C('Transformers','Transformers use self-attention to relate every token to every other token in parallel, replacing recurrent networks and powering modern LLMs.'),
+C('Foundation Models','Foundation models are large pretrained models adapted to many downstream tasks through prompting or fine-tuning.'),
+C('Multimodal AI','Multimodal AI processes and combines several modalities such as text, images, audio and video in one model.'),
+C('AI Agents','AI agents use an LLM to plan, call tools or APIs, observe results and loop until a goal is achieved.'),
+C('RAG','Retrieval-Augmented Generation retrieves relevant chunks from a knowledge base using embeddings and a vector search, adds them to the prompt, and generates a grounded answer with sources. It reduces hallucination.'),
+C('Fine-Tuning','Fine-tuning continues training a pretrained model on a smaller domain dataset to specialise its style or knowledge. LoRA makes it cheap.'),
+C('Tokenization','Tokenization splits text into tokens (words or sub-words) mapped to integer ids; models read and price text in tokens.'),
+C('Embeddings','Embeddings are dense numeric vectors capturing meaning; similar texts have vectors with high cosine similarity.'),
+C('Vector Databases','Vector databases such as Pinecone, FAISS, Chroma and pgvector store embeddings and run fast nearest-neighbour search for RAG.'),
+C('Context Window','The context window is the maximum number of tokens a model can read at once, including prompt, retrieved documents and the answer.'),
+C('Zero-Shot Learning','Zero-shot learning asks a model to do a task from instructions alone with no examples.'),
+C('Few-Shot Learning','Few-shot learning puts a handful of input-output examples in the prompt so the model imitates the pattern.'),
+C('Hallucination','Hallucination is when a model states fluent but false information. Grounding with RAG, citations and lower temperature reduce it.'),
+C('Delivery','Standard delivery slot is today 9:00 AM to 11:00 AM in Bengaluru. Orders above Rs 500 get free delivery, otherwise Rs 30 fee.'),
+C('Payments','We accept UPI, credit and debit cards, net banking and cash on delivery.'),
+C('Returns','Fresh items can be returned at the doorstep if damaged. Refunds reach the original payment method in 2 to 4 days.'),
+];

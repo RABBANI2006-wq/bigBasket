@@ -1,0 +1,22 @@
+const T=(title,what,how,ex)=>({title,what,how,ex});
+export default [
+T('Generative Artificial Intelligence','AI that creates new text, images, code, audio or video instead of only classifying data.','Models learn the distribution of training data and sample new outputs from it.','ChatGPT, Claude, Midjourney, GitHub Copilot.'),
+T('Large Language Models (LLMs)','Huge transformer models trained on text to predict the next token.','Pretraining on trillions of tokens, then instruction tuning and RLHF.','Claude, GPT, Llama, Gemini.'),
+T('Prompt Engineering','Writing instructions that steer a model to a reliable output.','Give a role, context, constraints, examples and an output format.','"You are a grocery assistant. Reply in 2 bullet points."'),
+T('Natural Language Processing','Teaching computers to read, understand and write human language.','Tokenization, embeddings, parsing, classification, generation.','Spam filters, translation, sentiment analysis.'),
+T('Machine Learning','Algorithms that learn patterns from data to predict outcomes.','Split data into train/test, fit a model, measure accuracy.','The purchase-prediction model on the ML page.'),
+T('Deep Learning','Machine learning with many-layered neural networks.','Layers learn features automatically; trained on GPUs with backpropagation.','Image recognition, speech-to-text.'),
+T('Neural Networks','Layers of weighted neurons joined by activation functions.','Forward pass computes output; backpropagation updates weights to reduce loss.','A 3-layer network classifying digits.'),
+T('Transformers','Architecture built on self-attention that processes all tokens in parallel.','Attention scores decide which tokens matter to each other.','Every modern LLM.'),
+T('Foundation Models','Large pretrained models adapted to many tasks.','Pretrain once, then prompt or fine-tune per task.','GPT, Claude, CLIP, Stable Diffusion.'),
+T('Multimodal AI','Models that handle text, images, audio and video together.','Each modality is encoded into a shared embedding space.','Describe a photo of your fridge and get a recipe.'),
+T('AI Agents','LLMs that plan, call tools and loop until a goal is done.','Thought, action (tool call), observation, repeat.','An agent that searches products and fills your basket.'),
+T('Retrieval-Augmented Generation (RAG)','Answer with facts retrieved from your own documents.','Chunk docs, embed, store in a vector DB, retrieve top-k, add to prompt, generate with citations.','The chatbot in this project (server/rag.js).'),
+T('Fine-Tuning','Further training a pretrained model on domain data.','Update all weights or small adapters (LoRA) on labelled examples.','A support bot trained on past tickets.'),
+T('Tokenization','Splitting text into tokens that map to integer ids.','Byte-pair encoding merges frequent character pairs into sub-words.','"unbelievable" becomes un + believ + able.'),
+T('Embeddings','Vectors that place similar meanings close together.','An encoder maps text to numbers; closeness is measured by cosine similarity.','"milk" is nearer "curd" than "laptop".'),
+T('Vector Databases','Stores that index embeddings for fast similarity search.','Approximate nearest neighbour indexes such as HNSW.','Pinecone, FAISS, Chroma, pgvector.'),
+T('Context Windows','The maximum tokens a model can read in one request.','Prompt + retrieved docs + answer must fit inside it.','A 200K-token window holds a long book.'),
+T('Zero-Shot Learning','Doing a task from instructions only, with no examples.','Rely on knowledge learned in pretraining.','"Classify this review as positive or negative."'),
+T('Few-Shot Learning','Giving a few examples inside the prompt.','Model imitates the pattern shown in the examples.','Two labelled reviews, then a new one to label.'),
+T('Hallucination in AI','Confident but false output.','Reduce with RAG grounding, citations, low temperature and verification.','Inventing a product that does not exist.')];
